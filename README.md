@@ -23,3 +23,7 @@ Vendor counts reflect the selected catalog, not comparative vendor security or e
 ## Validation checklist
 
 Test a valid official snapshot, duplicate CVE identifiers, missing required fields, invalid dates and vendor filters. Screenshots and runtime validation remain pending.
+
+## Snapshot data validation
+
+A local CISA KEV snapshot dated 2026-11-30 was checked with pandas: 1,810 records, 1,810 unique CVE IDs and zero invalid addition dates. Top vendor counts: Microsoft 391, Cisco 104, Apple 96, Adobe 83, Google 77. This validates the input data and descriptive aggregation, not the Streamlit interface. Counts are not vendor risk rates.
