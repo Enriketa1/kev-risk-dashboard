@@ -8,3 +8,18 @@ pip install streamlit pandas
 streamlit run app.py
 ```
 Download the official JSON from https://www.cisa.gov/known-exploited-vulnerabilities-catalog and upload it in the app. No network requests are made by the app. Results depend on the uploaded snapshot.
+
+## Dashboard functionality
+
+- Upload a CISA KEV JSON snapshot and validate required fields.
+- Deduplicate CVE identifiers and filter by vendor.
+- Inspect the number of unique catalog entries, top vendors and monthly catalog additions.
+- Review the underlying filtered records.
+
+## Interpretation
+
+Vendor counts reflect the selected catalog, not comparative vendor security or exploitation rates. Monthly counts describe catalog additions, not dates of exploitation. Preserve the snapshot date when reporting findings.
+
+## Validation checklist
+
+Test a valid official snapshot, duplicate CVE identifiers, missing required fields, invalid dates and vendor filters. Screenshots and runtime validation remain pending.
